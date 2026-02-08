@@ -1,0 +1,571 @@
+* {
+    padding: 0;
+}
+
+/* 1. Use a more-intuitive box-sizing model */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+    margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    height: 100%;
+    /* 4. Add accessible line-height */
+    line-height: 1.5;
+    /* 5. Improve text rendering */
+    -webkit-font-smoothing: antialiased;
+    font-family:
+        FF Mark,
+        Arial;
+    position: relative;
+}
+
+/* 6. Improve media defaults */
+img,
+picture,
+video,
+canvas,
+svg {
+    color: inherit;
+    display: block;
+    max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+    text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+    font-size: inherit;
+    font-weight: inherit;
+}
+
+.text-muted {
+    color: var(--text-muted);
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-end {
+    justify-content: flex-end;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.align-baseline {
+    align-items: baseline;
+}
+
+.grid {
+    display: grid;
+}
+
+.place-items-center {
+    place-items: center;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.relative {
+    position: relative;
+}
+
+.absolute {
+    position: absolute;
+}
+
+.fixed {
+    position: fixed;
+}
+
+.sticky {
+    position: sticky;
+}
+
+.padding-100 {
+    padding: 0.25rem;
+}
+
+.padding-200 {
+    padding: 0.5rem;
+}
+
+.padding-300 {
+    padding: 0.75rem;
+}
+
+.padding-400 {
+    padding: 1rem;
+}
+
+.padding-500 {
+    padding: 1.5rem;
+}
+
+.padding-600 {
+    padding: 2rem;
+}
+
+.padding-700 {
+    padding: 3rem;
+}
+
+.padding-800 {
+    padding: 4rem;
+}
+
+.padding-900 {
+    padding: 5rem;
+}
+
+.padding-x-100 {
+    padding-inline: 0.25rem;
+}
+
+.padding-x-200 {
+    padding-inline: 0.5rem;
+}
+
+.padding-x-300 {
+    padding-inline: 0.75rem;
+}
+
+.padding-x-400 {
+    padding-inline: 1rem;
+}
+
+.padding-x-500 {
+    padding-inline: 1.5rem;
+}
+
+.padding-x-600 {
+    padding-inline: 2rem;
+}
+
+.padding-x-700 {
+    padding-inline: 3rem;
+}
+
+.padding-x-800 {
+    padding-inline: 4rem;
+}
+
+.padding-x-900 {
+    padding-inline: 5rem;
+}
+
+.padding-y-100 {
+    padding-block: 0.25rem;
+}
+
+.padding-y-200 {
+    padding-block: 0.5rem;
+}
+
+.padding-y-300 {
+    padding-block: 0.75rem;
+}
+
+.padding-y-400 {
+    padding-block: 1rem;
+}
+
+.padding-y-500 {
+    padding-block: 1.5rem;
+}
+
+.padding-y-600 {
+    padding-block: 2rem;
+}
+
+.padding-y-700 {
+    padding-block: 3rem;
+}
+
+.padding-y-800 {
+    padding-block: 4rem;
+}
+
+.padding-y-900 {
+    padding-block: 5rem;
+}
+
+.padding-top-100 {
+    padding-top: 0.25rem;
+}
+
+.padding-top-200 {
+    padding-top: 0.5rem;
+}
+
+.padding-top-300 {
+    padding-top: 0.75rem;
+}
+
+.padding-top-400 {
+    padding-top: 1rem;
+}
+
+.padding-top-500 {
+    padding-top: 1.5rem;
+}
+
+.padding-top-600 {
+    padding-top: 2rem;
+}
+
+.padding-top-700 {
+    padding-top: 3rem;
+}
+
+.padding-top-800 {
+    padding-top: 4rem;
+}
+
+.padding-top-900 {
+    padding-top: 5rem;
+}
+
+.padding-bottom-100 {
+    padding-bottom: 0.25rem;
+}
+
+.padding-bottom-200 {
+    padding-bottom: 0.5rem;
+}
+
+.padding-bottom-300 {
+    padding-bottom: 0.75rem;
+}
+
+.padding-bottom-400 {
+    padding-bottom: 1rem;
+}
+
+.padding-bottom-500 {
+    padding-bottom: 1.5rem;
+}
+
+.padding-bottom-600 {
+    padding-bottom: 2rem;
+}
+
+.padding-bottom-700 {
+    padding-bottom: 3rem;
+}
+
+.padding-bottom-800 {
+    padding-bottom: 4rem;
+}
+
+.padding-bottom-900 {
+    padding-bottom: 5rem;
+}
+
+.margin-bottom-100 {
+    margin-bottom: 0.25rem;
+}
+
+.margin-bottom-200 {
+    margin-bottom: 0.5rem;
+}
+
+.margin-bottom-300 {
+    margin-bottom: 0.75rem;
+}
+
+.margin-bottom-400 {
+    margin-bottom: 1rem;
+}
+
+.margin-bottom-500 {
+    margin-bottom: 1.5rem;
+}
+
+.margin-bottom-600 {
+    margin-bottom: 2rem;
+}
+
+.margin-bottom-700 {
+    margin-bottom: 3rem;
+}
+
+.margin-bottom-800 {
+    margin-bottom: 4rem;
+}
+
+.margin-bottom-900 {
+    margin-bottom: 5rem;
+}
+
+.margin-left-100 {
+    margin-left: 0.25rem;
+}
+
+.margin-left-200 {
+    margin-left: 0.5rem;
+}
+
+.margin-left-300 {
+    margin-left: 0.75rem;
+}
+
+.margin-left-400 {
+    margin-left: 1rem;
+}
+
+.margin-left-500 {
+    margin-left: 1.5rem;
+}
+
+.margin-left-600 {
+    margin-left: 2rem;
+}
+
+.margin-left-700 {
+    margin-left: 3rem;
+}
+
+.margin-left-800 {
+    margin-left: 4rem;
+}
+
+.margin-left-900 {
+    margin-left: 5rem;
+}
+
+.margin-top-auto {
+    margin-top: auto;
+}
+
+.gap-100 {
+    gap: 0.25rem;
+}
+
+.gap-200 {
+    gap: 0.5rem;
+}
+
+.gap-300 {
+    gap: 0.75rem;
+}
+
+.gap-400 {
+    gap: 1rem;
+}
+
+.gap-500 {
+    gap: 1.5rem;
+}
+
+.gap-600 {
+    gap: 2rem;
+}
+
+.gap-700 {
+    gap: 3rem;
+}
+
+.gap-800 {
+    gap: 4rem;
+}
+
+.gap-900 {
+    gap: 5rem;
+}
+
+.w-fit {
+    width: fit-content;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.opacity-75 {
+    opacity: 0.75;
+}
+
+.opacity-80 {
+    opacity: 0.8;
+}
+
+.opacity-0 {
+    opacity: 0;
+}
+
+.display-none {
+    display: none;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.font-regular {
+    font-weight: 400;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.text-xs {
+    font-size: 0.75rem;
+}
+
+.text-sm {
+    font-size: 0.875rem;
+}
+
+.text-base {
+    font-size: 1rem;
+}
+
+.text-lg {
+    font-size: 1.125rem;
+}
+
+.text-xl {
+    font-size: 1.25rem;
+}
+
+.text-2xl {
+    font-size: 1.5rem;
+}
+
+.text-3xl {
+    font-size: 1.875rem;
+}
+
+.text-4xl {
+    font-size: 2.25rem;
+}
+
+.text-5xl {
+    font-size: 3rem;
+}
+
+.text-6xl {
+    font-size: 3.75rem;
+}
+
+.text-7xl {
+    font-size: 4.5rem;
+}
+
+.text-8xl {
+    font-size: 6rem;
+}
+
+.text-9xl {
+    font-size: 8rem;
+}
+
+:root {
+    --bg-dark: hsl(0, 0%, 0%);
+    --bg: hsl(0, 0%, 18%);
+    --bg-hover: hsl(0, 0%, 28%);
+    --bg-light: hsl(0, 0%, 35%);
+    --bg-light-hover: hsl(0, 0%, 35%);
+
+    --bg-accent: hsl(34, 100%, 50%);
+
+    --text: hsl(0, 0%, 100%);
+}
+
+body {
+    display: grid;
+    place-items: center;
+}
+
+.calculator {
+    background: var(--bg-dark);
+    color: var(--text);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    width: 4.75rem;
+    height: 4.75rem;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+}
+
+.num-grid {
+    display: grid;
+    height: fit-content;
+    gap: 0.5rem;
+    grid-template-columns: auto auto auto;
+}
